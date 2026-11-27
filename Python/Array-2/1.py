@@ -16,8 +16,6 @@ for i in range(10):
     mediaNotas += nota
     if nota > maior:
         maior = nota
-        
-        
     notas.append(nota)
 
 media = mediaNotas / 10
