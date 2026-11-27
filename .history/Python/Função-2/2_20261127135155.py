@@ -1,0 +1,8 @@
+#Desenvolva uma função que recebe através de parâmetros, duas 
+# cadeias de caracteres e retorna verdadeiro se as
+#cadeias são iguais e falso caso contrário. Obs. fazer comparações
+# “caractere por caractere” até definir o valor de retorno.
+
+def igual(x):
+    if x == x:
+        
