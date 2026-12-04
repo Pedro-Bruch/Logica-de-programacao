@@ -1,0 +1,1 @@
+def conceito(a,b,c,d)
