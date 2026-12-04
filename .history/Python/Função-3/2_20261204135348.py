@@ -1,0 +1,16 @@
+#2- Análise de Números Pares e Ímpares
+#Crie um programa que leia 20 números inteiros.
+#Requisitos:
+#uma função que conte números pares
+#uma função que conte números ímpares
+#uma função que calcule a soma dos pares
+#O programa deve exibir todas as análises.
+
+par = 0
+impar = 0
+somaPar = 0
+
+def pares(x):
+    if x % 2 == 0:
+        par += 1
+        
